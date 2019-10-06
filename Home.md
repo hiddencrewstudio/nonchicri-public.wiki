@@ -8,7 +8,7 @@ Landing page - [https://test.nonchicri.com](https://test.nonchicri.com)
 
 P2P trading platform main application  
 [https://test.app.nonchicri.com](https://test.app.nonchicri.com)  
-Test credentials may be found [here]()
+Test credentials may be found [here](https://github.com/hiddencrewstudio/nonchicri-public/wiki/Test-Users)
 
 ## Users
 
