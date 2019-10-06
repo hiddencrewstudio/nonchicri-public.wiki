@@ -19,7 +19,7 @@ API KEY: e749795e-9203-493e-92f1-25f2fcb78da5
 ## Products
 
 Service for operations under products.  
-[swagger](https://products.users.nonchicri.com)  
+[swagger](https://test.products.nonchicri.com)  
 API KEY: e749795e-9203-493e-92f1-25f2fcb78da5
 
 ## Payments
