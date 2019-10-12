@@ -29,4 +29,4 @@ Service for payments and processing. DON'T TOUCH!
 API KEY: e749795e-9203-493e-92f1-25f2fcb78da5
 
 ## Logging system:
-[link]()
+[link](https://logs-test.nonchicri.com)
