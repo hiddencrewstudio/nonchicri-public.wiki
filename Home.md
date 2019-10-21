@@ -15,7 +15,7 @@ Test credentials may be found [here](https://github.com/hiddencrewstudio/nonchic
 Service for CRUD operations under users.  
 [swagger](https://test.users.nonchicri.com)  
 API KEY: e749795e-9203-493e-92f1-25f2fcb78da5
-PUBLIC API KEY: NOTFORPROD
+PUBLIC API KEY: NOTFORPROD  
 USER MANAGEMENT API KEY: NOTFORPROD
 
 ## Products
