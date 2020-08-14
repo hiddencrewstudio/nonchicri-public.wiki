@@ -27,7 +27,7 @@ API KEY: e749795e-9203-493e-92f1-25f2fcb78da5
 ## Payments
 
 Service for payments and processing. DON'T TOUCH!  
-[swagger](https://test.payments.users.nonchicri.com)  
+[swagger](https://test.payments.nonchicri.com)  
 API KEY: e749795e-9203-493e-92f1-25f2fcb78da5
 
 ## Logging system:
