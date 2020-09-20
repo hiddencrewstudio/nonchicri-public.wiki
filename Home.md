@@ -13,7 +13,7 @@ Test credentials may be found [here](https://github.com/hiddencrewstudio/nonchic
 ## Users
 
 Service for CRUD operations under users.  
-[swagger](https://test.users.nonchicri.com)  
+[swagger](https://users-test.nonchicri.com)  
 API KEY: e749795e-9203-493e-92f1-25f2fcb78da5
 PUBLIC API KEY: NOTFORPROD  
 USER MANAGEMENT API KEY: NOTFORPROD  
@@ -21,13 +21,13 @@ USER MANAGEMENT API KEY: NOTFORPROD
 ## Products
 
 Service for operations under products.  
-[swagger](https://test.products.nonchicri.com)  
+[swagger](https://products-test.nonchicri.com)  
 API KEY: e749795e-9203-493e-92f1-25f2fcb78da5
 
 ## Payments
 
 Service for payments and processing. DON'T TOUCH!  
-[swagger](https://test.payments.nonchicri.com)  
+[swagger](https://payments-test.nonchicri.com)  
 API KEY: e749795e-9203-493e-92f1-25f2fcb78da5
 
 ## Logging system:
